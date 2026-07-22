@@ -18,7 +18,7 @@ Git Updater `14.0.0` successfully discovered and installed stable Git tag `v0.0.
 - configured primary branch: `main`
 - primary-branch header: `Version: 0.0.2`
 - Git tag / GitHub Release: [`v0.0.2`](https://github.com/code-atlantic/git-updater-v-tag-canary/releases/tag/v0.0.2)
-- `main` target commit: `d2b64707c7ca24c5a6704e2d405da6fa5f63d819`
+- validated `v0.0.2` release commit: `d2b64707c7ca24c5a6704e2d405da6fa5f63d819` (the later harness/evidence commit does not change the plugin version)
 - release asset SHA-256: `357a019ad95d1bf6d59db5d4efdd42158db3d4bd82a2f7c7e566037013be93fc`
 
 ## Required proof
@@ -48,4 +48,3 @@ Result: no update was offered. This proves the older false-negative pattern: a v
 - Stable `v` tags are therefore approved. Prerelease detection remains a separate contract and was not tested here.
 
 Reproduce with `./tests/run-v-tag-canary.sh`.
-
