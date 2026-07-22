@@ -34,11 +34,10 @@ WP_CLI::log(
 			'status'            => 'pass',
 			'control'           => 'unbumped-primary',
 			'remote_version'    => $remote,
-			'newest_tag_in_api' => array_key_first( $cache['tags'] ?? [] ),
+			'newest_tag_in_api' => $cache['tags'][0] ?? null,
 			'update_offered'    => false,
 			'no_update_version' => is_object( $no_update ) ? ( $no_update->new_version ?? null ) : null,
 		],
 		JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES
 	)
 );
-

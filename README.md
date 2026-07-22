@@ -22,6 +22,10 @@ Run:
 ```
 
 Set `KEEP_ENV=1` to leave the disposable environment running for inspection after the run.
+Set `REUSE_ENV=1 KEEP_ENV=1` to rerun against an already-started disposable environment.
+
+The harness uses `GITHUB_TOKEN` when supplied, otherwise the current `gh` CLI token, to avoid GitHub's low anonymous API limit. It passes the token over standard input, removes it from the disposable WordPress options on exit, and never prints it.
 
 Prerelease channels are outside this stable-release canary and require their own test.
 
+Latest evidence: [`evidence/2026-07-22-v-tag-canary.md`](evidence/2026-07-22-v-tag-canary.md).
