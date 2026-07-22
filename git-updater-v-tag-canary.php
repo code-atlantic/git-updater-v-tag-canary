@@ -3,7 +3,7 @@
  * Plugin Name: Git Updater V-Tag Canary
  * Plugin URI: https://github.com/code-atlantic/git-updater-v-tag-canary
  * Description: Disposable end-to-end canary for Git Updater stable v-tag releases.
- * Version: 0.0.1
+ * Version: 0.0.2
  * Requires at least: 6.9
  * Requires PHP: 8.0
  * Author: Code Atlantic
@@ -15,5 +15,4 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CODE_ATLANTIC_GIT_UPDATER_V_TAG_CANARY_VERSION', '0.0.1' );
-
+define( 'CODE_ATLANTIC_GIT_UPDATER_V_TAG_CANARY_VERSION', '0.0.2' );
