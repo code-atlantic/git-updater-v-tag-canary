@@ -1,0 +1,15 @@
+{
+  "core": "WordPress/WordPress#7.0.2",
+  "phpVersion": "8.0",
+  "port": 8897,
+  "testsPort": 8898,
+  "config": {
+    "WP_DEBUG": true,
+    "WP_DEBUG_LOG": true,
+    "WP_ENVIRONMENT_TYPE": "local"
+  },
+  "mappings": {
+    "wp-content/canary-tests": "./tests"
+  }
+}
+
